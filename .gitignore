@@ -1,0 +1,33 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.pgdata/
+*.log
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Hardhat / Vite
+node_modules/
+dist/
+build/
+blockchain/cache/
+blockchain/artifacts/
+
+# Local test databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

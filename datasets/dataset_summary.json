@@ -1,0 +1,31 @@
+{
+  "source": "CICIDS2017 (c01dsnap/CIC-IDS2017)",
+  "total_rows": 26018,
+  "features": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Mean",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Fwd IAT Mean",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "PSH Flag Count",
+    "RST Flag Count",
+    "Average Packet Size",
+    "Init_Win_bytes_forward"
+  ],
+  "class_distribution": {
+    "BENIGN": 8000,
+    "DOS": 6000,
+    "BRUTE FORCE": 6000,
+    "PORT SCAN": 5997,
+    "SQL INJECTION": 21
+  }
+}
